@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:e94560&height=230&section=header&text=Shreyash%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20AI%20that%20protects%20money%20and%20people&descSize=18&descAlignY=58" width="100%"/>
+  <a href="https://shreyashsinghegi2-oss.github.io/">
+    <img src="hero.gif" width="100%" alt="Shreyash Singh AI Research Campus: click to enter the live 3D experience"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://shreyashsinghegi2-oss.github.io/"><img src="https://img.shields.io/badge/ENTER%20THE%203D%20CAMPUS-%E2%86%92-5fd4ff?style=for-the-badge&labelColor=071226" alt="Enter the 3D campus"/></a>
 </p>
 
 <p align="center">
