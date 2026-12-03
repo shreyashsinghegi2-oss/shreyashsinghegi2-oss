@@ -38,6 +38,29 @@
 
 ---
 
+### 🛰️ Spotlight: SKANDA
+
+<p align="center">
+  <b>SKANDA</b>: Spatio-temporal Knowledge Aggregation Network for Detection and Analysis<br/>
+  Real-time open-source geospatial intelligence on a WebGL globe.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16-0B1220?style=for-the-badge&logo=nextdotjs&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/MapLibre-WebGL-0B1220?style=for-the-badge&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/OSINT-Geospatial-2D6A73?style=for-the-badge" />
+</p>
+
+- 🚢 Live ship tracking (AIS) and aircraft, on one globe
+- 🛰️ Daily satellite imagery overlays (NASA GIBS)
+- 🔔 Area alerts to Telegram or webhooks, plus a 24-hour replay
+- ⚔️ Live conflict events (GDELT by default, ACLED or UCDP when keyed)
+- 🇮🇳 India coverage: NDMA official warnings, NCS earthquakes, Indian ports
+- 🤖 AI analyst with bring-your-own Mistral key, held only in the browser
+
+---
+
 ### 🛠️ Tech Stack
 
 <p align="center">
@@ -54,6 +77,7 @@
 
 | Project | What it does |
 |---|---|
+| 🛰️ **[SKANDA](https://github.com/shreyashsinghegi2-oss/skanda)** | Real-time OSINT and geospatial intelligence dashboard: ships, aircraft, satellites, conflicts and India alerts on a WebGL globe |
 | 💸 **ArthaMind AI** | AI financial platform for India: budgeting, insights and money guidance |
 | 🛡️ **MobiArmor** | Detects scam calls, messages and fraud on your phone |
 | 🔥 **SENTINEL.AI** | Arduino smoke and intrusion detection system |
