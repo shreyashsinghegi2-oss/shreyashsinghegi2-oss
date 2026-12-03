@@ -41,23 +41,36 @@
 ### 🛰️ Spotlight: SKANDA
 
 <p align="center">
-  <b>SKANDA</b>: Spatio-temporal Knowledge Aggregation Network for Detection and Analysis<br/>
-  Real-time open-source geospatial intelligence on a WebGL globe.
+  <a href="https://github.com/shreyashsinghegi2-oss/skanda"><img src="assets/skanda-banner.jpg" width="100%" alt="SKANDA: Spatio-temporal Knowledge Aggregation Network for Detection and Analysis"/></a>
+</p>
+
+<p align="center">
+  <b>Real-time open-source intelligence on one live globe.</b><br/>
+  Ships, aircraft, satellites, earthquakes, official warnings, conflict events, cameras and news, fused on a GPU-rendered map, with every source labelled live, delayed, curated or estimated.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-0B1220?style=for-the-badge&logo=nextdotjs&logoColor=00D4FF" />
-  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/TypeScript-strict-0B1220?style=for-the-badge&logo=typescript&logoColor=00D4FF" />
   <img src="https://img.shields.io/badge/MapLibre-WebGL-0B1220?style=for-the-badge&logoColor=00D4FF" />
-  <img src="https://img.shields.io/badge/OSINT-Geospatial-2D6A73?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tests-2000%2B-2D6A73?style=for-the-badge" />
 </p>
 
-- 🚢 Live ship tracking (AIS) and aircraft, on one globe
-- 🛰️ Daily satellite imagery overlays (NASA GIBS)
-- 🔔 Area alerts to Telegram or webhooks, plus a 24-hour replay
-- ⚔️ Live conflict events (GDELT by default, ACLED or UCDP when keyed)
-- 🇮🇳 India coverage: NDMA official warnings, NCS earthquakes, Indian ports
-- 🤖 AI analyst with bring-your-own Mistral key, held only in the browser
+<table>
+  <tr>
+    <td width="50%"><img src="assets/skanda-globe.jpg" alt="SKANDA globe"/></td>
+    <td width="50%"><img src="assets/skanda-ai.jpg" alt="SKANDA AI assistant"/></td>
+  </tr>
+</table>
+
+| | What it does |
+|---|---|
+| 👁️ **Watch** | Live aircraft, AIS ships, satellites, quakes, fires, weather, 17,000+ public cameras and NASA satellite imagery |
+| ⏪ **Remember** | 24-hour replay of ship and aircraft movements |
+| 🔔 **Warn** | Draw an area and get Telegram or webhook alerts when something appears inside it |
+| 🧠 **Understand** | An AI assistant that works the map for you, on your own Mistral (or other) key |
+| 🇮🇳 **India first** | Official IMD and NDMA warnings, NCS earthquakes and 17 Indian ports, no keys needed |
+| 🔌 **Open API** | 75+ documented endpoints and an MCP server for AI agents |
 
 ---
 
@@ -77,7 +90,7 @@
 
 | Project | What it does |
 |---|---|
-| 🛰️ **[SKANDA](https://github.com/shreyashsinghegi2-oss/skanda)** | Real-time OSINT and geospatial intelligence dashboard: ships, aircraft, satellites, conflicts and India alerts on a WebGL globe |
+| 🛰️ **[SKANDA](https://github.com/shreyashsinghegi2-oss/skanda)** | Real-time OSINT platform: ships, aircraft, satellites, official India warnings, conflict events and AI analysis on one live WebGL globe, with area alerts and 24h replay |
 | 💸 **ArthaMind AI** | AI financial platform for India: budgeting, insights and money guidance |
 | 🛡️ **MobiArmor** | Detects scam calls, messages and fraud on your phone |
 | 🔥 **SENTINEL.AI** | Arduino smoke and intrusion detection system |
