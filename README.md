@@ -93,10 +93,15 @@
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <!-- Add your LinkedIn URL and uncomment: <a href=""><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
+  <!-- Add your email and uncomment: <a href="mailto:"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> -->
   <a href="https://github.com/shreyashsinghegi2-oss"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
+
+---
+
+## Open-Source Contributions
+- **[scikit-bio #2755](https://github.com/scikit-bio/scikit-bio/issues/2755):** Reported a memory-allocation bug: `ace()` allocates memory in proportion to the largest count, causing a MemoryError at 10^10.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e94560,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
